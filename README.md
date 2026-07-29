@@ -32,6 +32,4 @@
 - 🌐 Portfolio: [amirahshahul.github.io](https://amirahshahul.github.io)
 - 📧 Email: shahulamirah2005@gmail.com
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Amirah50&show_icons=true&theme=dark&hide_border=true" alt="Amirah's GitHub Stats" />
-</p>
+
