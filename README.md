@@ -10,7 +10,6 @@
 ### 🚀 About Me
 
 - 🎓 Final-year **Bachelor of Computer Science (Hons.) Software Engineering** student at MMU Cyberjaya
-- 💼 Incoming Intern @ **M Telecommunications Sdn Bhd** (Aug–Oct 2026)
 - 🏆 **Top 9 Finalist** — Cisco Open Nexus Challenge (iNVENTX 2026), for my FYP project **CareerAI**
 - 🌱 Currently deepening my skills in AI-driven full-stack development
 - 📍 Based in Cyberjaya / Kuala Lumpur, Malaysia
