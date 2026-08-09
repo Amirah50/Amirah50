@@ -29,7 +29,7 @@
 
 ### 📫 Let's Connect
 
-- 🌐 Portfolio: [amirahshahul.github.io](https://amirahshahul.github.io)
+- 🌐 Portfolio: [amirahshahul.github.io]((https://amirah50.github.io/portfolio/))
 - 📧 Email: shahulamirah2005@gmail.com
 
 
